@@ -132,6 +132,62 @@
       *, *:before, *:after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+/* SOFTWARE SECTION */
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.software-card {
+  position: relative;
+  padding: 28px;
+  min-height: 150px;
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.software-card:hover {
+  transform: translateY(-5px);
+  border-color: #9b70ff;
+  background: rgba(155,112,255,0.08);
+}
+
+.software-number {
+  font-size: 11px;
+  color: #9b70ff;
+  letter-spacing: 2px;
+}
+
+.software-card h3 {
+  margin: 18px 0 8px;
+  font-size: 20px;
+}
+
+.software-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* RESPONSIVE SOFTWARE GRID */
+
+@media (max-width: 768px) {
+  .software-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .software-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
   </style>
 </head>
 <body>
@@ -156,7 +212,7 @@
           Building believable images through detail, precision and visual storytelling.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#work">Explore my work <span>↗</span></a>
-          <a class="btn btn-ghost" href="mailto:garjeraju6@gmail.com?subject=Resume%20Request">Request resume ↗</a>
+          <a class="btn btn-ghost" href="resume.pdf" target="_blank">View Resume ↗</a>
           <a class="btn btn-ghost" href="#contact">Contact me</a>
         </div>
         <div class="hero-note">
@@ -174,10 +230,19 @@
           <div><div class="kicker">Featured presentation</div><h2>Showreel</h2></div>
           <p class="section-intro">My showreel will be featured here. The video link can be added when it is ready.</p>
         </div>
-        <div class="reel-frame reveal" aria-label="Showreel placeholder">
-          <div class="reel-content"><div class="play" aria-hidden="true">▶</div><h3>Showreel coming soon</h3><p>VFX Compositing · Rotoscoping · Visual Storytelling</p></div>
-        </div>
-      </div>
+        <a class="reel-frame reveal"
+   href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+   target="_blank"
+   rel="noopener"
+   aria-label="Watch my VFX showreel">
+
+  <div class="reel-content">
+    <div class="play" aria-hidden="true">▶</div>
+    <h3>Watch My Showreel</h3>
+    <p>VFX Compositing · Rotoscoping · Visual Storytelling</p>
+  </div>
+
+</a>
     </section>
 
     <section id="about">
@@ -213,6 +278,10 @@
       </div>
     </section>
 
+<!-- SOFTWARE SECTION -->
+    <section class="section" id="software"><div class="container"><div class="section-heading reveal"><span class="eyebrow">MY TOOLKIT</span><h2>Software <span class="gradient-text">Expertise</span></h2><p>Industry-standard tools I use for VFX production.</p></div><div class="software-grid"><div class="software-card reveal"><span class="software-number">01</span><h3>Nuke</h3><p>Node-based compositing</p></div><div class="software-card reveal"><span class="software-number">02</span><h3>Silhouette</h3><p>Rotoscoping and paint</p></div><div class="software-card reveal"><span class="software-number">03</span><h3>After Effects</h3><p>Motion graphics and compositing</p></div><div class="software-card reveal"><span class="software-number">04</span><h3>Photoshop</h3><p>Image preparation and cleanup</p></div><div class="software-card reveal"><span class="software-number">05</span><h3>Mocha Pro</h3><p>Planar tracking and roto</p></div></div></div></section><!-- END SOFTWARE SECTION -->
+    
+
     <section id="work">
       <div class="wrap">
         <div class="section-head reveal">
@@ -220,12 +289,12 @@
           <p class="section-intro">Each tile can link to a YouTube playlist, Vimeo showcase, ArtStation project or another public work page. No uploads or admin panel required.</p>
         </div>
         <div class="work-grid">
-          <article class="work-card reveal"><div class="work-visual"><span>01 / IMAGE MAKING</span></div><div class="work-info"><div><h3>Compositing</h3><p>Selected compositing work</p></div><span class="arrow">↗</span></div></article>
-          <article class="work-card reveal"><div class="work-visual"><span>02 / MATTE ARTISTRY</span></div><div class="work-info"><div><h3>Rotoscoping</h3><p>Roto and matte breakdowns</p></div><span class="arrow">↗</span></div></article>
-          <article class="work-card reveal"><div class="work-visual"><span>03 / EXTRACTION</span></div><div class="work-info"><div><h3>Keying</h3><p>Keying and screen replacement</p></div><span class="arrow">↗</span></div></article>
-          <article class="work-card reveal"><div class="work-visual"><span>04 / PLATE WORK</span></div><div class="work-info"><div><h3>Paint & Cleanup</h3><p>Clean plate and paint work</p></div><span class="arrow">↗</span></div></article>
-          <article class="work-card reveal"><div class="work-visual"><span>05 / CAMERA SPACE</span></div><div class="work-info"><div><h3>Matchmoving</h3><p>Tracking and matchmove projects</p></div><span class="arrow">↗</span></div></article>
-          <article class="work-card reveal"><div class="work-visual"><span>06 / CG & PLATE</span></div><div class="work-info"><div><h3>CGI Integration</h3><p>CG elements integrated into footage</p></div><span class="arrow">↗</span></div></article>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>01 / IMAGE MAKING</span></div><div class="work-info"><div><h3>Compositing</h3><p>Selected compositing work</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>02 / MATTE ARTISTRY</span></div><div class="work-info"><div><h3>Rotoscoping</h3><p>Roto and matte breakdowns</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>03 / EXTRACTION</span></div><div class="work-info"><div><h3>Keying</h3><p>Keying and screen replacement</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>04 / PLATE WORK</span></div><div class="work-info"><div><h3>Paint & Cleanup</h3><p>Clean plate and paint work</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>05 / CAMERA SPACE</span></div><div class="work-info"><div><h3>Matchmoving</h3><p>Tracking and matchmove projects</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>06 / CG & PLATE</span></div><div class="work-info"><div><h3>CGI Integration</h3><p>CG elements integrated into footage</p></div><span class="arrow">↗</span></div></a>
         </div>
       </div>
     </section>
@@ -237,8 +306,71 @@
           <p class="section-intro">Add your actual profile URLs to make it easy for recruiters and collaborators to find your work.</p>
         </div>
         <div class="link-grid reveal">
-          <a class="social-link" href="https://www.linkedin.com/in/vaibhavgarje" target="_blank" rel="noopener"><span><strong>LinkedIn</strong><small>Professional profile</small></span><b>↗</b></a>
-          <a class="social-link" href="mailto:garjeraju6@gmail.com"><span><strong>Email</strong><small>garjeraju6@gmail.com</small></span><b>↗</b></a>
+            <!-- LINKEDIN -->
+  <a class="social-link"
+     href="https://www.linkedin.com/in/vaibhavgarje"
+     target="_blank" rel="noopener">
+    <span>
+      <strong>LinkedIn</strong>
+      <small>Professional Profile</small>
+    </span>
+    <b>↗</b>
+  </a>
+
+  <!-- ARTSTATION -->
+  <a class="social-link"
+     href=""
+     data-profile-link>
+    <span>
+      <strong>ArtStation</strong>
+      <small>VFX Portfolio</small>
+    </span>
+    <b>↗</b>
+  </a>
+
+  <!-- VIMEO -->
+  <a class="social-link"
+     href=""
+     data-profile-link>
+    <span>
+      <strong>Vimeo</strong>
+      <small>Showreels and Breakdowns</small>
+    </span>
+    <b>↗</b>
+  </a>
+
+  <!-- YOUTUBE -->
+  <a class="social-link"
+     href=""
+     data-profile-link>
+    <span>
+      <strong>YouTube</strong>
+      <small>VFX Videos</small>
+    </span>
+    <b>↗</b>
+  </a>
+
+  <!-- INSTAGRAM -->
+  <a class="social-link"
+     href=""
+     data-profile-link>
+    <span>
+      <strong>Instagram</strong>
+      <small>Creative Profile</small>
+    </span>
+    <b>↗</b>
+  </a>
+
+  <!-- EMAIL -->
+  <a class="social-link"
+     href="mailto:garjeraju6@gmail.com">
+    <span>
+      <strong>Email</strong>
+      <small>garjeraju6@gmail.com</small>
+    </span>
+    <b>↗</b>
+  </a>
+
         </div>
       </div>
     </section>
@@ -278,5 +410,26 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   </script>
+
+<script>
+document.querySelectorAll("[data-profile-link]").forEach(link => {
+
+  const url = link.getAttribute("href").trim();
+
+  const isValid =
+    url !== "" &&
+    !url.includes("PASTE_") &&
+    /^https?:\/\//i.test(url);
+
+  if (isValid) {
+    link.href = https://www.linkedin.com/in/vaibhavgarje/;
+    link.target = "_blank";
+    link.rel = "noopener";
+  } else {
+    link.style.display = "none";
+  }
+
+});
+</script>
 </body>
 </html>
