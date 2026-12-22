@@ -9,65 +9,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  /* VG Particle Profile */
-.particle-profile {
-  position: relative;
-  width: 100%;
-  min-height: 380px;
-  overflow: hidden;
-  background: radial-gradient(circle, #172044 0%, #080b18 70%);
-  border-radius: 12px;
-}
-
-#vgParticles {
-  display: block;
-  width: 100%;
-  height: 380px;
-}
-
-.vg-initials {
-  position: absolute;
-  top: 52%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font-size: 42px;
-  font-weight: 800;
-  letter-spacing: 4px;
-  color: #ffffff;
-  text-shadow: 0 0 20px #4c9dff;
-  pointer-events: none;
-}
-
-.vg-caption {
-  position: absolute;
-  bottom: 22px;
-  left: 0;
-  width: 100%;
-  text-align: center;
-  color: #9fc8ff;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 3px;
-}
-
-@media (max-width: 768px) {
-  .particle-profile {
-    min-height: 300px;
-  }
-
-  #vgParticles {
-    height: 300px;
-  }
-
-  .vg-initials {
-    font-size: 34px;
-  }
-
-  .vg-caption {
-    font-size: 10px;
-    letter-spacing: 2px;
-  }
-}
   <style>
     :root {
       --bg: #090a0e; --panel: #11131a; --panel-2: #151823; --text: #f3f4f8;
@@ -306,7 +247,7 @@
 
     <section id="about">
       <div class="wrap about-grid">
-        <div class="about-mark reveal"><div class="particle-profile"><canvas id="vgParticles"></canvas><div class="vg-initials">VG</div><div class="vg-caption">VFX ARTIST / COMPOSITING & ROTO</div></div></div>
+        <div class="about-mark reveal"><span>VFX ARTIST / COMPOSITING & ROTO</span></div>
         <div class="about-copy reveal">
           <div class="kicker">A little about me</div>
           <h2>Crafting the<br>invisible details.</h2>
@@ -454,109 +395,6 @@ document.querySelectorAll("[data-profile-link]").forEach(link => {
   }
 
 });
-// VG Particle Profile Animation
-const canvas = document.getElementById("vgParticles");
-
-if (canvas) {
-  const ctx = canvas.getContext("2d");
-  const particles = [];
-  const width = 600;
-  const height = 380;
-
-  canvas.width = width;
-  canvas.height = height;
-
-  const targets = [];
-
-  // Head outline
-  for (let a = 0; a < Math.PI * 2; a += 0.055) {
-    targets.push({
-      x: 300 + Math.cos(a) * 48,
-      y: 115 + Math.sin(a) * 48
-    });
-  }
-
-  // Shoulders and body outline
-  for (let a = Math.PI; a <= Math.PI * 2; a += 0.035) {
-    targets.push({
-      x: 300 + Math.cos(a) * 125,
-      y: 315 + Math.sin(a) * 110
-    });
-  }
-
-  // Neck
-  for (let y = 165; y < 205; y += 5) {
-    targets.push({ x: 280, y });
-    targets.push({ x: 320, y });
-  }
-
-  // Body details
-  for (let x = 220; x <= 380; x += 8) {
-    targets.push({ x, y: 210 + Math.abs(x - 300) * 0.12 });
-  }
-
-  // VG initials as particle targets
-  const textCanvas = document.createElement("canvas");
-  textCanvas.width = width;
-  textCanvas.height = height;
-
-  const textCtx = textCanvas.getContext("2d");
-  textCtx.font = "bold 58px Arial";
-  textCtx.textAlign = "center";
-  textCtx.fillText("VG", 300, 275);
-
-  const pixels = textCtx.getImageData(0, 0, width, height).data;
-
-  for (let y = 0; y < height; y += 5) {
-    for (let x = 0; x < width; x += 5) {
-      const index = (y * width + x) * 4;
-
-      if (pixels[index + 3] > 100) {
-        targets.push({ x, y });
-      }
-    }
-  }
-
-  targets.forEach((target) => {
-    particles.push({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      targetX: target.x,
-      targetY: target.y,
-      size: Math.random() * 1.8 + 1,
-      speed: Math.random() * 0.035 + 0.025
-    });
-  });
-
-  let started = false;
-
-  function animate() {
-    ctx.clearRect(0, 0, width, height);
-
-    particles.forEach((p) => {
-      p.x += (p.targetX - p.x) * p.speed;
-      p.y += (p.targetY - p.y) * p.speed;
-
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-      ctx.fillStyle = "#69b7ff";
-      ctx.shadowBlur = 10;
-      ctx.shadowColor = "#278cff";
-      ctx.fill();
-    });
-
-    requestAnimationFrame(animate);
-  }
-
-  const observer = new IntersectionObserver((entries) => {
-    if (entries[0].isIntersecting && !started) {
-      started = true;
-      animate();
-    }
-  }, { threshold: 0.35 });
-
-  observer.observe(canvas);
-}
 </script>
 </body>
 </html>
