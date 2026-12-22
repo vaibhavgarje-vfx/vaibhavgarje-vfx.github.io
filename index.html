@@ -122,55 +122,13 @@
       .reel-frame { min-height: 270px; }
 
 
-/* ABOUT SECTION */
 .about-grid {
-  display: grid;
-  grid-template-columns: 0.75fr 1.25fr;
-  gap: 55px;
-  align-items: center;
+  display: block;
+  max-width: 850px;
 }
 
-.about-mark {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  min-height: 100%;
-  gap: 12px;
-}
-
-.about-profile-img {
-  width: 65px;
-  height: 65px;
-  object-fit: contain;
-  filter: invert(1);
-  opacity: 0.85;
-}
-
-.about-mark span {
-  font-size: 9px;
-  letter-spacing: 1.3px;
-  line-height: 1.6;
-  color: var(--accent);
-  font-weight: 700;
-}
-
-/* MOBILE RESPONSIVE */
-@media (max-width: 768px) {
-  .about-grid {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-
-  .about-mark {
-    min-height: 100px;
-  }
-
-  .about-profile-img {
-    width: 55px;
-    height: 55px;
-  }
+.about-copy {
+  width: 100%;
 }
 
     }
@@ -350,11 +308,15 @@
     <span>VFX ARTIST / COMPOSITING & ROTO</span>
   </div>
 
+<div class="wrap about-grid">
   <div class="about-copy reveal">
     <div class="kicker">A little about me</div>
     <h2>Crafting the<br>invisible details.</h2>
+
     <p>I’m Vaibhav Garje, a VFX Compositing Artist and Roto Artist based in India. I’m focused on developing strong visual effects craft, with attention to clean edges, seamless integration and the details that make a shot feel real.</p>
+
     <p>This portfolio brings together my showreel, selected projects and professional links. I’m interested in connecting with VFX studios, artists and teams working on compelling screen content.</p>
+
     <div class="chips">
       <span class="chip">Compositing</span>
       <span class="chip">Rotoscoping</span>
@@ -363,8 +325,8 @@
       <span class="chip">CG Integration</span>
     </div>
   </div>
-
 </div>
+
     </section>
 
     <section class="skills" id="skills">
