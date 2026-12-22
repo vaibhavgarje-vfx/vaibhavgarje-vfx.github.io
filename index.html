@@ -120,6 +120,31 @@
       .contact-panel { padding: 30px 24px; display: block; }
       .contact-panel .btn { margin-top: 24px; }
       .reel-frame { min-height: 270px; }
+
+.about-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin: 25px 0;
+}
+
+.about-profile-img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  border-radius: 50%;
+  filter: invert(1);
+  opacity: 0.9;
+}
+
+.about-mark span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--accent);
+}
     }
     @media (max-width: 440px) {
       .link-grid { grid-template-columns: 1fr; }
@@ -289,7 +314,7 @@
 
     <section id="about">
       <div class="wrap about-grid">
-        <div class="about-mark reveal"><span>VFX ARTIST / COMPOSITING & ROTO</span></div>
+        <div class="about-mark reveal"><img src="assets/profile.webp"alt="VFX Artist Profile"class="about-profile-img"><span>VFX ARTIST / COMPOSITING & ROTO</span></div>
         <div class="about-copy reveal">
           <div class="kicker">A little about me</div>
           <h2>Crafting the<br>invisible details.</h2>
@@ -400,7 +425,7 @@
    rel="noopener noreferrer">
   <span>
     <strong>Behance</strong>
-    <small>behance.net/YOUR_USERNAME</small>
+    <small>Creative Folio</small>
   </span>
   <b>↗</b>
 </a>
