@@ -61,7 +61,9 @@
     .reel-content h3 { font: 500 23px "Space Grotesk", sans-serif; margin-bottom: 6px; }
     .reel-content p { color: #a4a8b5; font-size: 12px; margin-bottom: 0; }
     .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 90px; align-items: start; }
+    .about-mark { min-height: 340px; background: linear-gradient(145deg, #191b29, #10121a); border: 1px solid var(--line); display: flex; align-items: end; padding: 30px; position: relative; overflow: hidden; }
     .about-mark:before { content: "VG"; position: absolute; right: -13px; top: 8px; font: 700 180px/.9 "Space Grotesk", sans-serif; letter-spacing: -.13em; color: rgba(155,140,255,.12); }
+    .about-mark span { color: #d8d5ef; font: 500 13px "Space Grotesk", sans-serif; position: relative; }
     .about-copy p { color: var(--muted); font-size: 15px; margin: 22px 0; }
     .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 25px; }
     .chip { border: 1px solid var(--line); background: rgba(255,255,255,.025); padding: 8px 12px; color: #c9cbd4; font-size: 11px; border-radius: 3px; }
@@ -118,19 +120,6 @@
       .contact-panel { padding: 30px 24px; display: block; }
       .contact-panel .btn { margin-top: 24px; }
       .reel-frame { min-height: 270px; }
-
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0;
-  align-items: start;
-}
-
-.about-copy {
-  width: 100%;
-  max-width: 850px;
-}
 
 /* SOFTWARE SECTION */
 
@@ -288,33 +277,15 @@
 
     <section id="about">
       <div class="wrap about-grid">
-
-  <div class="about-mark reveal">
-    <img src="assets/profile.webp"
-         alt="VFX Artist Profile"
-         class="about-profile-img">
-    <span>VFX ARTIST / COMPOSITING & ROTO</span>
-  </div>
-
-
-<div class="wrap about-grid">
-  <div class="about-copy reveal">
-    <div class="kicker">A little about me</div>
-    <h2>Crafting the<br>invisible details.</h2>
-
-    <p>I’m Vaibhav Garje, a VFX Compositing Artist and Roto Artist based in India. I’m focused on developing strong visual effects craft, with attention to clean edges, seamless integration and the details that make a shot feel real.</p>
-
-    <p>This portfolio brings together my showreel, selected projects and professional links. I’m interested in connecting with VFX studios, artists and teams working on compelling screen content.</p>
-
-    <div class="chips">
-      <span class="chip">Compositing</span>
-      <span class="chip">Rotoscoping</span>
-      <span class="chip">Paint & Cleanup</span>
-      <span class="chip">Keying</span>
-      <span class="chip">CG Integration</span>
-    </div>
-  </div>
-</div>
+        <div class="about-mark reveal"><span>VFX ARTIST / COMPOSITING & ROTO</span></div>
+        <div class="about-copy reveal">
+          <div class="kicker">A little about me</div>
+          <h2>Crafting the<br>invisible details.</h2>
+          <p>I’m Vaibhav Garje, a VFX Compositing Artist and Roto Artist based in India. I’m focused on developing strong visual effects craft, with attention to clean edges, seamless integration and the details that make a shot feel real.</p>
+          <p>This portfolio brings together my showreel, selected projects and professional links. I’m interested in connecting with VFX studios, artists and teams working on compelling screen content.</p>
+          <div class="chips"><span class="chip">Compositing</span><span class="chip">Rotoscoping</span><span class="chip">Paint & Cleanup</span><span class="chip">Keying</span><span class="chip">CG Integration</span></div>
+        </div>
+      </div>
 
     </section>
 
