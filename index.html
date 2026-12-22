@@ -9,6 +9,50 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+/* SKILLS SECTION */
+.skills-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.skill-group {
+  padding: 15px 16px;
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.025);
+}
+
+.skill-group h4 {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0 0 12px;
+}
+
+.skill-group .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 0 !important;
+}
+
+.skill-group .chip {
+  font-size: 11px;
+  padding: 6px 11px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(255,255,255,0.045);
+  transition: 0.25s ease;
+}
+
+.skill-group .chip:hover {
+  border-color: var(--accent);
+  background: rgba(255,255,255,0.09);
+  transform: translateY(-2px);
+}
   <style>
     :root {
       --bg: #090a0e; --panel: #11131a; --panel-2: #151823; --text: #f3f4f8;
@@ -272,9 +316,46 @@
           <article class="skill"><small>05 / TRACKING</small><h3>Tracking</h3><p>Supporting stable and believable shot integration.</p></article>
           <article class="skill"><small>06 / CG</small><h3>CG Integration</h3><p>Blending computer-generated elements into plates.</p></article>
         </div>
-        <div class="chips" style="margin-top:22px">
-          <span class="chip">Nuke</span><span class="chip">Silhouette</span><span class="chip">After Effects</span><span class="chip">Photoshop</span><span class="chip">Mocha Pro</span>
-        </div>
+        
+<!-- SKILLS & SOFTWARE -->
+<div class="skills-section" style="margin-top:22px">
+
+  <div class="skill-group">
+    <h4>SOFTWARE KNOWLEDGE</h4>
+    <div class="chips">
+      <span class="chip">Nuke</span>
+      <span class="chip">Silhouette</span>
+      <span class="chip">3DE</span>
+      <span class="chip">Mocha Pro</span>
+      <span class="chip">After Effects</span>
+      <span class="chip">Photoshop</span>
+      <span class="chip">Illustrator</span>
+      <span class="chip">CorelDRAW</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <h4>AI TOOLS</h4>
+    <div class="chips">
+      <span class="chip">ChatGPT</span>
+      <span class="chip">Claude</span>
+      <span class="chip">Google Gemini</span>
+      <span class="chip">Midjourney</span>
+      <span class="chip">Adobe Firefly</span>
+      <span class="chip">Magnific AI</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <h4>DEVELOPMENT & AI INTEGRATION</h4>
+    <div class="chips">
+      <span class="chip">Python + AI</span>
+      <span class="chip">HTML + AI</span>
+      <span class="chip">CSS + AI</span>
+    </div>
+  </div>
+
+</div>
       </div>
     </section>
     
@@ -285,12 +366,12 @@
           <p class="section-intro"></p>
         </div>
         <div class="work-grid">
-          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>01 / IMAGE MAKING</span></div><div class="work-info"><div><h3>Compositing</h3><p>Selected compositing work</p></div><span class="arrow">↗</span></div></a>
-          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>02 / MATTE ARTISTRY</span></div><div class="work-info"><div><h3>Rotoscoping</h3><p>Roto and matte breakdowns</p></div><span class="arrow">↗</span></div></a>
-          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>03 / EXTRACTION</span></div><div class="work-info"><div><h3>Keying</h3><p>Keying and screen replacement</p></div><span class="arrow">↗</span></div></a>
-          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>04 / PLATE WORK</span></div><div class="work-info"><div><h3>Paint & Cleanup</h3><p>Clean plate and paint work</p></div><span class="arrow">↗</span></div></a>
-          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>05 / CAMERA SPACE</span></div><div class="work-info"><div><h3>Matchmoving</h3><p>Tracking and matchmove projects</p></div><span class="arrow">↗</span></div></a>
-          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID"target="_blank"rel="noopener"><div class="work-visual"><span>06 / CG & PLATE</span></div><div class="work-info"><div><h3>CGI Integration</h3><p>CG elements integrated into footage</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=PLPhFHdtyeHDQ"target="_blank"rel="noopener"><div class="work-visual"><span>01 / IMAGE MAKING</span></div><div class="work-info"><div><h3>Compositing</h3><p>Selected compositing work</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=PLAfdjfGhfjco"target="_blank"rel="noopener"><div class="work-visual"><span>02 / MATTE ARTISTRY</span></div><div class="work-info"><div><h3>Rotoscoping</h3><p>Roto and matte breakdowns</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=PLBADaTG1s4qE"target="_blank"rel="noopener"><div class="work-visual"><span>03 / EXTRACTION</span></div><div class="work-info"><div><h3>Keying</h3><p>Keying and screen replacement</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=PLEJ3pBEs232c"target="_blank"rel="noopener"><div class="work-visual"><span>04 / PLATE WORK</span></div><div class="work-info"><div><h3>Paint & Cleanup</h3><p>Clean plate and paint work</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=PLAM8tihsBgyU"target="_blank"rel="noopener"><div class="work-visual"><span>05 / CAMERA SPACE</span></div><div class="work-info"><div><h3>Matchmoving</h3><p>Tracking and matchmove projects</p></div><span class="arrow">↗</span></div></a>
+          <a class="work-card reveal"href="https://www.youtube.com/playlist?list=PLU4YOLwbuHGA"target="_blank"rel="noopener"><div class="work-visual"><span>06 / CG & PLATE</span></div><div class="work-info"><div><h3>CGI Integration</h3><p>CG elements integrated into footage</p></div><span class="arrow">↗</span></div></a>
         </div>
       </div>
     </section>
@@ -314,9 +395,21 @@
     <b>↗</b>
   </a>
 
+  <!-- BEHANCE -->
+<a class="social-link"
+   href="https://www.behance.net/vaibhavgarje"
+   target="_blank"
+   rel="noopener noreferrer">
+  <span>
+    <strong>Behance</strong>
+    <small>behance.net/YOUR_USERNAME</small>
+  </span>
+  <b>↗</b>
+</a>
+
   <!-- YOUTUBE -->
   <a class="social-link"
-     href=""
+     href="https://www.youtube.com/@vaibhavgarje-vfx"
      data-profile-link>
     <span>
       <strong>YouTube</strong>
@@ -344,7 +437,7 @@
         <div class="contact-panel reveal">
           <div><div class="kicker">Have a project or opportunity?</div><h2>Let’s connect.</h2><p>For studio roles, freelance work or professional collaborations, feel free to get in touch.</p></div>
           <a class="btn btn-primary" href="mailto:artist.vaibhav.g@gmail.com">Email me ↗</a>
-          <a class="btn btn-ghost"href="https://wa.me/91EnterNumber"target="_blank"rel="noopener">WhatsApp ↗</a>
+          <a class="btn btn-ghost"href="https://wa.me/919987843542"target="_blank"rel="noopener">WhatsApp ↗</a>
         </div>
       </div>
     </section>
