@@ -61,9 +61,7 @@
     .reel-content h3 { font: 500 23px "Space Grotesk", sans-serif; margin-bottom: 6px; }
     .reel-content p { color: #a4a8b5; font-size: 12px; margin-bottom: 0; }
     .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 90px; align-items: start; }
-    .about-mark { min-height: 340px; background: linear-gradient(145deg, #191b29, #10121a); border: 1px solid var(--line); display: flex; align-items: end; padding: 30px; position: relative; overflow: hidden; }
     .about-mark:before { content: "VG"; position: absolute; right: -13px; top: 8px; font: 700 180px/.9 "Space Grotesk", sans-serif; letter-spacing: -.13em; color: rgba(155,140,255,.12); }
-    .about-mark span { color: #d8d5ef; font: 500 13px "Space Grotesk", sans-serif; position: relative; }
     .about-copy p { color: var(--muted); font-size: 15px; margin: 22px 0; }
     .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 25px; }
     .chip { border: 1px solid var(--line); background: rgba(255,255,255,.025); padding: 8px 12px; color: #c9cbd4; font-size: 11px; border-radius: 3px; }
@@ -123,26 +121,16 @@
 
 
 .about-grid {
-  display: block;
-  max-width: 850px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  align-items: start;
 }
 
 .about-copy {
   width: 100%;
+  max-width: 850px;
 }
-
-    }
-    @media (max-width: 440px) {
-      .link-grid { grid-template-columns: 1fr; }
-      .skill-grid { grid-template-columns: 1fr; }
-      .footer-inner { display: block; }
-      .footer-inner span { display: block; margin-top: 7px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *:before, *:after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
-      .reveal { opacity: 1; transform: none; }
-    }
 
 /* SOFTWARE SECTION */
 
@@ -307,6 +295,7 @@
          class="about-profile-img">
     <span>VFX ARTIST / COMPOSITING & ROTO</span>
   </div>
+
 
 <div class="wrap about-grid">
   <div class="about-copy reveal">
